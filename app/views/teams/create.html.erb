@@ -1,23 +1,9 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="UTF-8">
-    <title>Basketball Team</title>
-  </head>
-  <body>
-    <!--
-      TODO: Display the team information here!
+<h1>Basketball Team Details</h1>
 
-      Your view should display:
-      - Team Name: [team name]
-      - Coach: [coach name]
-      - Point Guard: [pg name]
-      - Shooting Guard: [sg name]
-      - Power Forward: [pf name]
-      - Small Forward: [sf name]
-      - Center: [c name]
-
-      Use the data passed from your controller action.
-    -->
-  </body>
-</html>
+<p><strong>Team Name:</strong> <%= @team_data[:name] %></p>
+<p><strong>Coach:</strong> <%= @team_data[:coach] %></p>
+<p><strong>Point Guard:</strong> <%= @team_data[:pg] %></p>
+<p><strong>Shooting Guard:</strong> <%= @team_data[:sg] %></p>
+<p><strong>Power Forward:</strong> <%= @team_data[:pf] %></p>
+<p><strong>Small Forward:</strong> <%= @team_data[:sf] %></p>
+<p><strong>Center:</strong> <%= @team_data[:c] %></p>

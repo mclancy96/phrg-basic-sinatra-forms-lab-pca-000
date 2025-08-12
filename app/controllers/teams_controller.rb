@@ -1,5 +1,10 @@
 class TeamsController < ApplicationController
-  # TODO: Add your controller actions here
-  # You'll need a 'new' action to display the form
-  # You'll need a 'create' action to process the form submission
+  def new
+    # Render the new team form
+  end
+
+  def create
+    # Process the form submission and display the team
+    @team_data = params
+  end
 end
